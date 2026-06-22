@@ -1,0 +1,25 @@
+services:
+  backend:
+    build: ./backend
+    environment:
+      - PAGESPEED_API_KEY=${PAGESPEED_API_KEY:-}
+      - DATABASE_URL=sqlite+aiosqlite:////data/sitescan.db
+      - SCREENSHOT_DIR=/data/screenshots
+      - PUBLIC_BASE_URL=${PUBLIC_BASE_URL:-}
+      - CORS_ORIGINS=${CORS_ORIGINS:-http://localhost:8080}
+    volumes:
+      - sitescan-data:/data
+    expose:
+      - "8000"
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  sitescan-data:
