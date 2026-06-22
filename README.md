@@ -8,7 +8,7 @@ Gebaut als öffentliche Lead-Maschine: jedes Audit ist ein potenzieller Redesign
 FastAPI + Playwright + Google PageSpeed Insights im Backend, React + Vite + Tailwind im
 Dark-Glow-Glass-Stil im Frontend.
 
-<!-- ![SiteScan Demo](portfolio/demo.gif) -->
+![SiteScan – 60-Sekunden-Audit, Score-Ring & Euro-Verlust live](portfolio/demo.gif)
 
 ## 🎯 Das Problem
 
@@ -43,6 +43,16 @@ Euro-Betrag übersetzt – kein Bauchgefühl, sondern nachvollziehbare Annahmen 
 - **Mock-Modus** (`MOCK_MODE=1`): komplett offline lauffähig, ohne Key und ohne Chromium
 
 Vollständige, geprüfte Funktionsliste: [`FEATURES.md`](FEATURES.md).
+
+## 📸 Screenshots
+
+| Startseite | Report – Score, Euro-Verlust, Subscores |
+|---|---|
+| [![Startseite](portfolio/01-landing.png)](portfolio/01-landing.png) | [![Report](portfolio/02-report-hero.png)](portfolio/02-report-hero.png) |
+
+| Conversion-Killer + Mobil-Screenshot | Transparente Methodik (Quellen) |
+|---|---|
+| [![Killer](portfolio/03-report-killers.png)](portfolio/03-report-killers.png) | [![Methodik](portfolio/04-methodik.png)](portfolio/04-methodik.png) |
 
 ## 🛠️ Tech-Stack
 
